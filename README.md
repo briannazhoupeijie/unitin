@@ -1,12 +1,10 @@
 # Unitin
 
 
-> **状态：设计阶段（Pre-alpha）**
-
+> Unitin 取自  Union Train And Inference (Pre-alpha）
 
 <img src="assets/logo/unitin-logo.svg" alt="Unitin logo" width="180" />
 
-> Unitin 取自 **Union Train And Inference**
 
 核心主张：训练与推理不该是两套系统，而是同一平台上的两种状态；再往前一步，语言与物理两个生态也不该各自重建一遍基础设施。
 
@@ -20,6 +18,16 @@
 
 **③ One RSI — Optimizing Training and Inference Alike**
 一个 RSI 演进系统，同时处理训练与推理框架的定制，同时优化训练与推理侧的负载，"Union Train And Inference"是自演化层面的核心设计目标。
+
+## 整体架构
+
+图 1 · 上层：L5 业务与生态、L4 产品入口、L3 平台功能层；左侧为 One RSI 与 Third Party 适配器。
+
+<img src="assets/arch/arch1.png" alt="Unitin 整体架构（上）：业务与生态 · 产品入口 · 平台功能层" width="100%" />
+
+图 2 · 下层：L2 自定义扩展层（四类负载抽象与 Core 模块）、L1 运行的基础设施。
+
+<img src="assets/arch/arch2.png" alt="Unitin 整体架构（下）：自定义扩展层 · 运行的基础设施" width="100%" />
 
 ---
 
