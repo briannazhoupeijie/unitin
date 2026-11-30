@@ -23,11 +23,11 @@
 
 图 1 · 上层：L5 业务与生态、L4 产品入口、L3 平台功能层；左侧为 One RSI 与 Third Party 适配器。
 
-<img src="assets/arch/arch1.png" alt="Unitin 整体架构（上）：业务与生态 · 产品入口 · 平台功能层" width="100%" />
+<img src="assets/arch1.png" alt="Unitin 整体架构（上）：业务与生态 · 产品入口 · 平台功能层" width="100%" />
 
 图 2 · 下层：L2 自定义扩展层（四类负载抽象与 Core 模块）、L1 运行的基础设施。
 
-<img src="assets/arch/arch2.png" alt="Unitin 整体架构（下）：自定义扩展层 · 运行的基础设施" width="100%" />
+<img src="assets/arch2.png" alt="Unitin 整体架构（下）：自定义扩展层 · 运行的基础设施" width="100%" />
 
 ---
 
