@@ -21,7 +21,7 @@
 
 ## 整体架构
 
-图 1 · 上层：L5 业务与生态、L4 产品入口、L3 平台功能层；左侧为 One RSI 与 Third Party 适配器。
+图 1 · 上层：L5 业务与生态、L4 产品入口、L3 平台功能层；右侧为 One RSI 与 Third Party 适配器。
 
 <img src="assets/arch1.png" alt="Unitin 整体架构（上）：业务与生态 · 产品入口 · 平台功能层" width="100%" />
 
